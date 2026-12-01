@@ -1,24 +1,42 @@
-# Portfolio Irvandy Zainur
+# Personal Portfolio
 
-Starter portfolio menggunakan HTML, CSS, dan JavaScript murni.
+A personal portfolio website showcasing my background, projects, skills, and professional experience in Information Technology.
 
-## Cara menjalankan
-1. Ekstrak folder ZIP.
-2. Buka folder `irvandy-portfolio` di Visual Studio Code.
-3. Buka `index.html` di browser, atau gunakan ekstensi Live Server.
+## Built With
 
-## Yang perlu kamu personalisasi
-- Nama kampus dan periode pendidikan.
-- Detail pengalaman mengajar / pengalaman kerja.
-- Daftar skill sesuai kemampuan aktual.
-- URL GitHub, LinkedIn, email, dan CV.
-- Link repository dan dokumentasi project KantinKu.
-- Screenshot aplikasi KantinKu (gantikan visual mockup jika sudah siap).
+- HTML5
+- CSS3
+- JavaScript
 
-## Struktur
-- `index.html` — konten dan struktur halaman
-- `style.css` — tampilan dan responsivitas
-- `script.js` — navigasi mobile dan interaksi sederhana
+## Features
 
-## Deploy gratis
-Bisa dipublikasikan melalui GitHub Pages atau Netlify setelah konten dan tautan diverifikasi.
+- Personal introduction
+- Educational background
+- Skills and technologies
+- Featured projects
+- Professional experience
+- Contact information
+
+## Project Structure
+
+```text
+portofolio/
+├── index.html
+├── style.css
+├── script.js
+└── assets/
+```
+
+## Live Website
+
+[Visit My Portfolio](https://vanzainur.github.io/portofolio/)
+
+## Contact
+
+- GitHub: [@VanZainur](https://github.com/VanZainur)
+- LinkedIn: [Irvandy Zainur](https://www.linkedin.com/in/irvandy-zainur/)
+- Email: irvandyzainur088@gmail.com
+
+---
+
+© 2026 Irvandy Zainur Firmansyah
